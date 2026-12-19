@@ -34,8 +34,6 @@ pip install -r requirements.txt
 
 This project uses the **Chinese City Parking Dataset (CCPD2019)** ([detectRecog/CCPD](https://github.com/detectRecog/CCPD)), where every image filename encodes the ground-truth bounding box and all 7 license plate character indices.
 
-> **Step-by-Step Dataset Guide:** See [**Dataset_Setup_Guide.pdf**](Dataset_Setup_Guide.pdf) for complete instructions on downloading, extracting, organizing, and verifying CCPD2019 (including local setup and Google Colab setup).
-
 Place the extracted dataset under `DATA/CCPD2019/` with the official split files:
 
 ```text
